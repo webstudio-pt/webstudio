@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>webstudo | Portfólio de Programação</title>
+    <meta name="description" content="Portfólio de webstudo (@webstudo). Projetos web visualizados diretamente no site.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Arial', 'sans-serif'],
+                        mono: ['monospace']
+                    },
+                    colors: {
+                        dark: {
+                            bg: '#090D16',
+                            card: '#111827',
+                            border: '#1F2937'
+                        },
+                        brand: {
+                            DEFAULT: '#38BDF8',
+                            hover: '#0284C7'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="bg-dark-bg text-gray-100 font-sans antialiased">
+
+    <!-- Navbar -->
+    <nav class="bg-dark-bg/95 border-b border-dark-border sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="font-mono text-base font-semibold tracking-tight text-white">
+                    &lt;web<span class="text-brand">studo</span>/&gt;
+                </a>
+                
+                <div class="hidden md:flex space-x-8 text-sm text-gray-400">
+                    <a href="#projetos" class="hover:text-white transition">Projetos</a>
+                    <a href="#tecnologias" class="hover:text-white transition">Tecnologias</a>
+                    <a href="#contacto" class="hover:text-white transition">Contacto</a>
+                </div>
+
+                <a href="#projetos"
+                   class="bg-brand hover:bg-brand-hover text-dark-bg px-4 py-2 rounded-lg text-xs font-semibold transition">
+                    Ver Projetos
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="py-20 lg:py-28 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+            <span class="inline-block font-mono text-xs text-brand bg-brand/10 border border-brand/20 px-3 py-1 rounded-full mb-6">
+                Desenvolvimento Web & Programação • Portugal
+            </span>
+            <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white mb-6 leading-tight">
+                Olá, bem-vindo à <span class="text-brand">webstudo</span>. Explora os meus projetos diretamente aqui.
+            </h1>
+            <p class="text-gray-400 text-lg leading-relaxed mb-8">
+                Desenvolvo websites e aplicações web com foco em desempenho, organização e ligação a bases de dados. Clica em qualquer projeto abaixo para o visualizar no próprio site.
+            </p>
+            <div class="flex flex-wrap gap-4">
+                <a href="#projetos" class="bg-brand hover:bg-brand-hover text-dark-bg font-semibold px-6 py-3 rounded-xl transition">
+                    Explorar Projetos
+                </a>
+                <a href="#contacto"
+                   class="border border-dark-border hover:border-gray-500 text-gray-200 px-6 py-3 rounded-xl transition">
+                    Falar Comigo
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Secção de Projetos -->
+    <section id="projetos" class="py-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-dark-border">
+        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-8 gap-4">
+            <div>
+                <h2 class="text-3xl font-bold text-white">Projetos</h2>
+                <p class="text-gray-400 text-sm mt-1">Abre a pré-visualização interativa de cada projeto sem saíres desta página.</p>
+            </div>
+            <span id="projectCounter" class="font-mono text-xs text-gray-400">0 Projetos</span>
+        </div>
+
+        <!-- Filtros -->
+        <div id="techFilters" class="flex flex-wrap gap-2 mb-8"></div>
+
+        <!-- Grelha de Projetos -->
+        <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- Tecnologias -->
+    <section id="tecnologias" class="py-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-dark-border">
+        <h2 class="text-2xl font-bold text-white mb-6">Ferramentas & Tecnologias</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <div class="bg-dark-card border border-dark-border p-4 rounded-xl">
+                <p class="font-mono text-brand text-sm mb-1">Frontend</p>
+                <p class="text-gray-300 text-sm">HTML5, CSS3, Tailwind CSS, JavaScript</p>
+            </div>
+            <div class="bg-dark-card border border-dark-border p-4 rounded-xl">
+                <p class="font-mono text-brand text-sm mb-1">Backend & BD</p>
+                <p class="text-gray-300 text-sm">Supabase, SQL, Storage & Políticas</p>
+            </div>
+            <div class="bg-dark-card border border-dark-border p-4 rounded-xl">
+                <p class="font-mono text-brand text-sm mb-1">Publicação</p>
+                <p class="text-gray-300 text-sm">GitHub Pages, Netlify, Deploy Estático</p>
+            </div>
+            <div class="bg-dark-card border border-dark-border p-4 rounded-xl">
+                <p class="font-mono text-brand text-sm mb-1">Boas Práticas</p>
+                <p class="text-gray-300 text-sm">Responsive Design, Otimização Mobile</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-16 max-w-4xl mx-auto px-4 text-center">
+        <div class="bg-dark-card border border-dark-border rounded-2xl p-8 sm:p-10">
+            <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3">Queres falar sobre um projeto?</h2>
+            <p class="text-gray-400 text-sm sm:text-base max-w-lg mx-auto mb-6">
+                Podes entrar em contacto através do Instagram para falarmos sobre ideias e desenvolvimento web.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://www.instagram.com/webstudo/" target="_blank" rel="noopener noreferrer"
+                   class="bg-brand hover:bg-brand-hover text-dark-bg font-semibold px-6 py-3 rounded-xl transition">
+                    @webstudo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-dark-border py-8 text-center text-xs text-gray-500">
+        <p>© 2026 <span class="text-gray-300">webstudo</span> • Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Modal de Pré-Visualização do Projeto dentro do Site -->
+    <div id="previewModal" onclick="closePreviewModal()" class="fixed inset-0 bg-black/85 z-50 hidden items-center justify-center p-3 sm:p-6">
+        <div class="bg-dark-card border border-dark-border rounded-2xl w-full max-w-6xl h-[88vh] flex flex-col overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-dark-border bg-dark-bg">
+                <div class="min-w-0 pr-4">
+                    <h3 id="previewTitle" class="text-sm sm:text-base font-bold text-white truncate">Pré-visualização</h3>
+                    <p id="previewSummary" class="text-xs text-gray-400 truncate"></p>
+                </div>
+                <button type="button" onclick="closePreviewModal()" class="shrink-0 bg-dark-card hover:bg-dark-border text-gray-200 border border-dark-border px-3.5 py-1.5 rounded-lg text-xs font-medium transition">
+                    Fechar ✕
+                </button>
+            </div>
+            <iframe id="previewFrame" src="" title="Pré-visualização do projeto" class="w-full flex-1 bg-dark-bg border-0"></iframe>
+        </div>
+    </div>
+
+</body>
+</html>
