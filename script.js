@@ -7,7 +7,7 @@ const projects = [
         year: "2026",
         summary: "Website minimalista para fotógrafo e videógrafo com galeria editorial, filtros por categoria, compressão de imagens no navegador e painel admin com reordenação drag-and-drop.",
         tags: ["HTML", "Tailwind CSS", "JavaScript", "Supabase"],
-        liveUrl: "https://andrelima56780-sketch.github.io/peres-raw/"
+        liveUrl: "https://peres-raw.github.io/peres-raw/"
     }
 ];
 
